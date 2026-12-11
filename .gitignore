@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Large raw datasets
+data/raw/item_properties_part1.csv
+data/raw/item_properties_part2.csv
+data/raw/events.csv
+
+# Temporary files
+git_objects.txt
+main)
